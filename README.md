@@ -9,4 +9,4 @@
 ### :sun_with_face: I’m looking for help with seeking experience in climate data science.
 ### :telephone_receiver: How to reach me: Daisy.mpratt@gmail.com
 ### :sparkles: Pronouns: She/her 
-### :surfer: I love history, music and motorcycling around Laos. I'm excited to see the outcomes of NLP when applied to the study of history in the future.
+### :surfer: 
